@@ -1,1 +1,1 @@
-Crear el método resta en la clase DecimalCollection que devuelve el resultado de la resta de los elementos del List<Double>.
+Crear el método resta en la clase DecimalCollection que devuelve el resultado de la resta de los elemento.
