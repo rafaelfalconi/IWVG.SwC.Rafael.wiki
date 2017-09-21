@@ -1,0 +1,1 @@
+Crear el método lower en la clase DecimalCollection que devuelve el elemento menor los elemento.
