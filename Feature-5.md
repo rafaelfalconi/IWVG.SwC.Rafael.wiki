@@ -1,0 +1,1 @@
+Crear el método multiplicar en la clase DecimalCollection que devuelve el resultado de la multiplicación de los elementos.
